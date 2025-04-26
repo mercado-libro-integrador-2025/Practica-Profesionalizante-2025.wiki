@@ -7,7 +7,7 @@
 
 ### Equipo de trabajo:
 * Cascallares, Facundo.
-* Luna Dalla Lasta Marcelo Javier
+* Luna Dalla Lasta Marcelo Javier.
 * Navarrete, Romina Gabriela.
-* Nobiltá Ivette Jael
-* Ñañez Nahir Nicolás 
+* Nobiltá Ivette Jael.
+* Ñañez Nahir Nicolás. 
