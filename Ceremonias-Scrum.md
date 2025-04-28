@@ -267,7 +267,7 @@ Reflexión final
 - Romi: [Sí / No / Detalles]
 - Nahir: [Sí / No / Detalles]
 
-### Sprint Review - Sprint 1
+### Sprint Review - Sprint 2
 
 **Fecha:** -
 
@@ -285,7 +285,7 @@ Estado final del Sprint
 
 - [Cumplido / Parcialmente Cumplido / No Cumplido]
 
-### Sprint Retrospective - Sprint 1
+### Sprint Retrospective - Sprint 2
 
 **Fecha:** -
 
