@@ -4,7 +4,7 @@ Este [repositorio](https://github.com/mercado-libro-integrador-2025/MercadoLibro
 
 🔹 Documentos:
 
-IEEE 830 (Requisitos comunes con la app web).
+[IEEE830 - MercadoLibro 2025.pdf](https://github.com/user-attachments/files/19950052/IEEE830.-.MercadoLibro.2025.pdf)
 
 Diagramas: Casos de Uso, Navegación de Activitys.
 
