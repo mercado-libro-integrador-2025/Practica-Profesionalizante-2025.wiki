@@ -1,1 +1,321 @@
-.
+## Bienvenido a la sección donde registramos todas las Ceremonias Scrum realizadas durante el desarrollo del proyecto Mercado Libre Integrador 2025.
+
+Scrum propone eventos regulares para garantizar la transparencia, la inspección y la adaptación del proyecto. A continuación, detallamos cada ceremonia y su aplicación en este proyecto.
+
+### Sprint Planning - Sprint 0
+
+**Fecha:** 25/04/2025
+
+**Participantes:**  
+- Ivette Nobiltá (Scrum Master)  
+- Romina Gabriela Navarrete (Developer)  
+- Nahir Nicolás Ñañez (Developer)
+- Marcelo Luna Dalla Lasta (Developer)
+
+🎯 Objetivos del Sprint
+
+- Logra conectarse a la Organización/ repositorio GitHub.
+- Logra agregar Issues como Historia de Usuarios.
+- Logra agregar Milestone por Sprints: Se debe agregar un hito o milestone, que engloba al sprint con fechas de inicio y final.
+- Logra realizar Commit/historial Wiki/carga de issues: queda registro de participación de todos los miembros del grupo
+- Logra crear Wiki con registro de ceremonias por SPRINT (daily, review, retrospective) y novedades del equipo
+- Respeta Nomenclatura de las issues sugeridas
+- Asigna y distribuye issues a cada miembro del equipo: 
+- Logra documentar el proyecto mediante en IEEE 830 para el cliente:  más requerimientos.
+- Utiliza kanban (Product Backlog, ToDo, In process, Finished).
+- Logra Esquematizar el proyecto web (Mapa de sitio)
+
+🚩 Observaciones
+
+- Terminar rápidamente el sprint 0 para estar al día con la entrega del sprint 1.
+
+### Daily Meeting - 29/04/2025
+
+**Participantes:**  
+- Ivette Nobiltá  
+- Romina Gabriela Navarrete  
+- Nahir Nicolás Ñañez
+- Marcelo Luna Dalla Lasta
+
+🔹 ¿Qué hice ayer?
+
+- Ivette: [Tarea realizada]
+- Romi: [Tarea realizada]
+- Nahir: [Tarea realizada]
+
+🔹 ¿Qué voy a hacer hoy?
+
+- Ivette: [Tarea planificada]
+- Romi: [Tarea planificada]
+- Nahir: [Tarea planificada]
+
+🔹 ¿Algún impedimento?
+
+- Ivette: [Sí / No / Detalles]
+- Romi: [Sí / No / Detalles]
+- Nahir: [Sí / No / Detalles]
+
+### Sprint Review - Sprint 0
+
+**Fecha:** -
+
+**Participantes:**  
+- Ivette Nobiltá (Scrum Master)  
+- Romina Gabriela Navarrete (Developer)  
+- Nahir Nicolás Ñañez (Developer)
+- Marcelo Luna Dalla Lasta (Developer)
+
+Feedback recibido
+
+- 
+
+Estado final del Sprint
+
+- [Cumplido / Parcialmente Cumplido / No Cumplido]
+
+### Sprint Retrospective - Sprint 0
+
+**Fecha:** -
+
+**Participantes:**  
+- Ivette Nobiltá (Scrum Master)  
+- Romina Gabriela Navarrete (Developer)  
+- Nahir Nicolás Ñañez (Developer)
+- Marcelo Luna Dalla Lasta (Developer)
+
+🟢 ¿Qué salió bien?
+
+- 
+- 
+
+🟠 ¿Qué se puede mejorar?
+
+- 
+- 
+
+Plan de Mejora
+
+- 
+- 
+
+Reflexión final
+
+- 
+
+----
+
+### Sprint Planning - Sprint 1
+
+**Fecha:** 
+
+**Participantes:**  
+- Ivette Nobiltá (Scrum Master)  
+- Romina Gabriela Navarrete (Developer)  
+- Nahir Nicolás Ñañez (Developer)
+- Marcelo Luna Dalla Lasta (Developer)
+
+🎯 Objetivos del Sprint
+
+- Logra realizar confirmaciones en GitHub (commits - ver [documentación](https://docs.github.com/es/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/about-commits))
+- Logra llevar actualizado el kanban del proyecto.
+- Logra documentar las ceremonias de planning, review y retrospective en Wiki mediante herramientas sugeridas ([Ideaboard](https://ideaboardz.com/), [Notion](https://www.notion.so/es-es/templates/category/retrospective), [Mural](https://app.mural.co/))
+- Logra mantener actualizado el documento de proyecto IEEE830. (Pueden dejar el link al google doc)
+- Logra crear una App SPA
+- Logra crear componentes desde el frontend para las distintas vistas del usuario
+- Logra realizar un sistema de ruteo en Angular
+- Logra realizar formularios reactivos para registro, login y carga de productos y servicios según especificación para el frontend en el apartado anterior.
+- Logra actualizar los diagramas solicitados
+- Logra crear un registro y login de usuarios mediante el acceso a los datos de la DB
+- Logra crear un CRUD de productos y/o servicios
+
+🚩 Observaciones
+
+- 
+
+### Daily Meeting - 
+
+**Participantes:**  
+- Ivette Nobiltá  
+- Romina Gabriela Navarrete  
+- Nahir Nicolás Ñañez
+- Marcelo Luna Dalla Lasta
+
+🔹 ¿Qué hice ayer?
+
+- Ivette: [Tarea realizada]
+- Romi: [Tarea realizada]
+- Nahir: [Tarea realizada]
+
+🔹 ¿Qué voy a hacer hoy?
+
+- Ivette: [Tarea planificada]
+- Romi: [Tarea planificada]
+- Nahir: [Tarea planificada]
+
+🔹 ¿Algún impedimento?
+
+- Ivette: [Sí / No / Detalles]
+- Romi: [Sí / No / Detalles]
+- Nahir: [Sí / No / Detalles]
+
+### Sprint Review - Sprint 1
+
+**Fecha:** -
+
+**Participantes:**  
+- Ivette Nobiltá (Scrum Master)  
+- Romina Gabriela Navarrete (Developer)  
+- Nahir Nicolás Ñañez (Developer)
+- Marcelo Luna Dalla Lasta (Developer)
+
+Feedback recibido
+
+- 
+
+Estado final del Sprint
+
+- [Cumplido / Parcialmente Cumplido / No Cumplido]
+
+### Sprint Retrospective - Sprint 1
+
+**Fecha:** -
+
+**Participantes:**  
+- Ivette Nobiltá (Scrum Master)  
+- Romina Gabriela Navarrete (Developer)  
+- Nahir Nicolás Ñañez (Developer)
+- Marcelo Luna Dalla Lasta (Developer)
+
+🟢 ¿Qué salió bien?
+
+- 
+- 
+
+🟠 ¿Qué se puede mejorar?
+
+- 
+- 
+
+Plan de Mejora
+
+- 
+- 
+
+Reflexión final
+
+- 
+
+----
+
+### Sprint Planning - Sprint 2
+
+**Fecha:** 
+
+**Participantes:**  
+- Ivette Nobiltá (Scrum Master)  
+- Romina Gabriela Navarrete (Developer)  
+- Nahir Nicolás Ñañez (Developer)
+- Marcelo Luna Dalla Lasta (Developer)
+
+🎯 Objetivos del Sprint
+
+- Logra realizar confirmaciones en GitHub (commits - ver [documentación](https://docs.github.com/es/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/about-commits))
+- Logra realizar un MERGE a la rama principal del proyecto (MAIN en el code de GitHub)
+- Logra mantener actualizado el flujo de las Issues y Milestones. (deberán estar cerradas, asignadas)
+- Logra llevar actualizado el kanban del proyecto.  (todas las issues en done o en el Product Backlog las que no se hicieron). 
+- Logra documentar las ceremonias de planning, review y retrospective en Wiki mediante herramientas sugeridas ([Ideaboard](https://ideaboardz.com/), [Notion](https://www.notion.so/es-es/templates/category/retrospective), [Mural](https://app.mural.co/))
+- Logra completar el documento de proyecto IEEE830. (Pueden dejar el link al google doc de donde se encuentra)
+- Logra generar un archivo Readme.md con el proyecto nuevo, en coherencia con lo presentado
+- Logra realizar al menos un caso de Testing (3 pruebas) tanto para la aplicación Web y como otro para la App Móvil.
+- Logra aplicar accesibilidad dentro del proyecto web/móvil
+- Logra definir en algún punto la seguridad tanto en la aplicación Web como en la App Móvil.
+- Logra que la aplicación funcione y compile correctamente.
+- Logra navegabilidad completa entre las activitys, funcionando los botones correctamente, regresando al punto principal	
+- Logra crear una página de contacto	
+- Aplica estética coherente en estilos y colores, imágenes, etc.	
+- Logra crear un login funcional (que se conecte con algún método sugerido)	
+- Logra CRUD básico funcional de productos o servicios y otro de usuarios	
+- Logra gestionar una persistencia de datos
+
+🚩 Observaciones
+
+- 
+
+### Daily Meeting - 
+
+**Participantes:**  
+- Ivette Nobiltá  
+- Romina Gabriela Navarrete  
+- Nahir Nicolás Ñañez
+- Marcelo Luna Dalla Lasta
+
+🔹 ¿Qué hice ayer?
+
+- Ivette: [Tarea realizada]
+- Romi: [Tarea realizada]
+- Nahir: [Tarea realizada]
+
+🔹 ¿Qué voy a hacer hoy?
+
+- Ivette: [Tarea planificada]
+- Romi: [Tarea planificada]
+- Nahir: [Tarea planificada]
+
+🔹 ¿Algún impedimento?
+
+- Ivette: [Sí / No / Detalles]
+- Romi: [Sí / No / Detalles]
+- Nahir: [Sí / No / Detalles]
+
+### Sprint Review - Sprint 1
+
+**Fecha:** -
+
+**Participantes:**  
+- Ivette Nobiltá (Scrum Master)  
+- Romina Gabriela Navarrete (Developer)  
+- Nahir Nicolás Ñañez (Developer)
+- Marcelo Luna Dalla Lasta (Developer)
+
+Feedback recibido
+
+- 
+
+Estado final del Sprint
+
+- [Cumplido / Parcialmente Cumplido / No Cumplido]
+
+### Sprint Retrospective - Sprint 1
+
+**Fecha:** -
+
+**Participantes:**  
+- Ivette Nobiltá (Scrum Master)  
+- Romina Gabriela Navarrete (Developer)  
+- Nahir Nicolás Ñañez (Developer)
+- Marcelo Luna Dalla Lasta (Developer)
+
+🟢 ¿Qué salió bien?
+
+- 
+- 
+
+🟠 ¿Qué se puede mejorar?
+
+- 
+- 
+
+Plan de Mejora
+
+- 
+- 
+
+Reflexión final
+
+- 
+**Notas Adicionales**
+
+Todas las ceremonias se registrarán en esta sección de la Wiki para garantizar transparencia y seguimiento.
+En cada Retrospectiva, se anotará un plan de mejora concreto para ser ejecutado en el siguiente Sprint.
+
+
