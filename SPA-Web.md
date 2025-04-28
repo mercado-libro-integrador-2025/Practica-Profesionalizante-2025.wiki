@@ -4,7 +4,7 @@ Este [repositorio](https://github.com/mercado-libro-integrador-2025/MercadoLibro
 
 🔹 Documentos:
 
-IEEE 830 (Especificación de Requisitos).
+[IEEE830 - MercadoLibro 2025.pdf](https://github.com/user-attachments/files/19950066/IEEE830.-.MercadoLibro.2025.pdf)
 
 Diagramas: DER, Modelo Relacional, Casos de Uso, Diagrama de Clases.
 
