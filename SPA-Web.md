@@ -1,7 +1,22 @@
-# Documento iee830
-## link:
-## anexo iee830 Link:
+## Bienvenido a la documentación de Mercado Libre Integrador 2025 - Aplicación Web
 
-Repositorio de la app: https://github.com/CodeSquadISPC
+Este [repositorio](https://github.com/mercado-libro-integrador-2025/MercadoLibroWeb) contiene el proyecto de desarrollo de una Single Page Application (SPA) e-commerce construida con Angular en el frontend y Django como backend, utilizando MySQL como base de datos.
 
+🔹 Documentos:
 
+IEEE 830 (Especificación de Requisitos).
+
+Diagramas: DER, Modelo Relacional, Casos de Uso, Diagrama de Clases.
+
+🌟 Objetivo
+Construir una plataforma web SPA que permita a los usuarios:
+
+Registrarse e iniciar sesión.
+
+Visualizar productos o servicios.
+
+Agregar productos al carrito y realizar compras.
+
+Redirigir a la app móvil.
+
+Gestionar su perfil y sus compras de forma segura.
