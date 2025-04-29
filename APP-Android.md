@@ -6,17 +6,22 @@ Este [repositorio](https://github.com/mercado-libro-integrador-2025/MercadoLibro
 
 [IEEE830 - MercadoLibro 2025.pdf](https://github.com/user-attachments/files/19950052/IEEE830.-.MercadoLibro.2025.pdf)
 
-Diagramas: Casos de Uso, Navegación de Activitys.
+Diagramas: Casos de Uso
+
+Navigation map:
+
+<img src="https://github.com/user-attachments/assets/58435c93-8419-4fcd-8321-c4322ddd62e8" width="300"/>
 
 🌟 Objetivo
-Desarrollar una aplicación Android que permita a los usuarios:
 
-Iniciar sesión de forma segura.
+* Desarrollar una aplicación Android que permita a los usuarios:
 
-Visualizar y gestionar productos.
+* Iniciar sesión de forma segura.
 
-Navegar entre diferentes pantallas (Activitys).
+* Visualizar y gestionar productos.
 
-Realizar operaciones CRUD.
+* Navegar entre diferentes pantallas (Activitys).
 
-Acceder a la web institucional desde la app.
+* Realizar operaciones CRUD.
+
+* Acceder a la web institucional desde la app.
