@@ -9,6 +9,7 @@ Este [repositorio](https://github.com/mercado-libro-integrador-2025/MercadoLibro
 Diagramas: Casos de Uso, Diagrama de Clases.
 
 [DER-mercadoLibro](https://github.com/user-attachments/assets/9e3ebd85-b058-4bc7-88ad-2b1a5505b395)
+
 [MER](https://github.com/user-attachments/assets/b14cc286-134a-4ab7-9006-7d164c1ebeb6)
 
 
