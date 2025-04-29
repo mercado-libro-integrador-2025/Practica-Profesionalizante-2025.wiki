@@ -8,8 +8,8 @@ Este [repositorio](https://github.com/mercado-libro-integrador-2025/MercadoLibro
 
 Diagramas: DER, Modelo Relacional, Casos de Uso, Diagrama de Clases.
 
-![DER-mercadoLibro](https://github.com/user-attachments/assets/9e3ebd85-b058-4bc7-88ad-2b1a5505b395)
-)
+[DER-mercadoLibro](https://github.com/user-attachments/assets/9e3ebd85-b058-4bc7-88ad-2b1a5505b395)
+
 
 🌟 Objetivo
 Construir una plataforma web SPA que permita a los usuarios:
