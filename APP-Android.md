@@ -6,7 +6,9 @@ Este [repositorio](https://github.com/mercado-libro-integrador-2025/MercadoLibro
 
 [IEEE830 - MercadoLibro 2025.pdf](https://github.com/user-attachments/files/19950052/IEEE830.-.MercadoLibro.2025.pdf)
 
-Diagramas: Casos de Uso
+Use case diagram: 
+
+<img src="https://github.com/user-attachments/assets/4030d0a3-5de8-4ee7-b90a-4abab0a2f848" width="300"/>
 
 Navigation map:
 
