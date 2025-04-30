@@ -116,6 +116,7 @@ Reflexión final
 - Romina Gabriela Navarrete (Developer)  
 - Nahir Nicolás Ñañez (Developer)
 - Marcelo Luna Dalla Lasta (Developer)
+- Octavio Arnaudo (Developer)
 
 🎯 Objetivos del Sprint
 
@@ -142,6 +143,7 @@ Reflexión final
 - Romina Gabriela Navarrete  
 - Nahir Nicolás Ñañez
 - Marcelo Luna Dalla Lasta
+- Octavio Arnaudo
 
 🔹 ¿Qué hice ayer?
 
@@ -149,6 +151,7 @@ Reflexión final
 - Romi: [Tarea realizada]
 - Nahir: [Tarea realizada]
 - Marcelo: [Tarea realizada]
+- Octavio: [Tarea realizada]
 
 🔹 ¿Qué voy a hacer hoy?
 
@@ -156,6 +159,7 @@ Reflexión final
 - Romi: [Tarea planificada]
 - Nahir: [Tarea planificada]
 - Marcelo: [Tarea planificada]
+- Octavio: [Tarea planificada]
 
 🔹 ¿Algún impedimento?
 
@@ -163,6 +167,7 @@ Reflexión final
 - Romi: [Sí / No / Detalles]
 - Nahir: [Sí / No / Detalles]
 - Marcelo: [Sí / No / Detalles]
+- Octavio: [Sí / No / Detalles]
 
 ### Sprint Review - Sprint 1
 
@@ -173,6 +178,7 @@ Reflexión final
 - Romina Gabriela Navarrete (Developer)  
 - Nahir Nicolás Ñañez (Developer)
 - Marcelo Luna Dalla Lasta (Developer)
+- Octavio Arnaudo (Developer)
 
 Feedback recibido
 
