@@ -37,23 +37,26 @@ Scrum propone eventos regulares para garantizar la transparencia, la inspección
 - Nahir Nicolás Ñañez
 - Marcelo Luna Dalla Lasta
 
-🔹 ¿Qué hice ayer?
+🔹 ¿Qué hice?
 
-- Ivette: [Tarea realizada]
-- Romi: [Tarea realizada]
-- Nahir: [Tarea realizada]
+- Ivette: Organización del sprint. Documentación de los proyectos.
+- Romina: Creación de milestones. Creación mapa de sitio.
+- Nahir: Creación de wiki. Creación de read me móvil y repo de documentación. 
+- Marcelo: Asignación de roles. Creación de read me web. Documentación de los proyectos.
 
-🔹 ¿Qué voy a hacer hoy?
+🔹 ¿Qué voy a hacer?
 
-- Ivette: [Tarea planificada]
-- Romi: [Tarea planificada]
-- Nahir: [Tarea planificada]
+- Ivette: Planificación sprint 1. Planificación ABP emprendedurismo y tecnología y desarrollo. Registro de ceremonias.
+- Romima: Solucionar conflictos de hardware.
+- Nahir: Comenzar tareas del sprint 1 (validaciones en los formularios)
+- Marcelo: Comenzar tareas del sprint 1.
 
 🔹 ¿Algún impedimento?
 
-- Ivette: [Sí / No / Detalles]
-- Romi: [Sí / No / Detalles]
-- Nahir: [Sí / No / Detalles]
+- Ivette: No
+- Romina: Conflictos de hardware
+- Nahir: No
+- Marcelo: tiempos
 
 ### Sprint Review - Sprint 0
 
@@ -132,7 +135,7 @@ Reflexión final
 
 - 
 
-### Daily Meeting - 
+### Daily Meeting - 02/05/2025
 
 **Participantes:**  
 - Ivette Nobiltá  
@@ -145,18 +148,21 @@ Reflexión final
 - Ivette: [Tarea realizada]
 - Romi: [Tarea realizada]
 - Nahir: [Tarea realizada]
+- Marcelo: [Tarea realizada]
 
 🔹 ¿Qué voy a hacer hoy?
 
 - Ivette: [Tarea planificada]
 - Romi: [Tarea planificada]
 - Nahir: [Tarea planificada]
+- Marcelo: [Tarea planificada]
 
 🔹 ¿Algún impedimento?
 
 - Ivette: [Sí / No / Detalles]
 - Romi: [Sí / No / Detalles]
 - Nahir: [Sí / No / Detalles]
+- Marcelo: [Sí / No / Detalles]
 
 ### Sprint Review - Sprint 1
 
@@ -254,18 +260,21 @@ Reflexión final
 - Ivette: [Tarea realizada]
 - Romi: [Tarea realizada]
 - Nahir: [Tarea realizada]
+- Marcelo: [Tarea realizada]
 
 🔹 ¿Qué voy a hacer hoy?
 
 - Ivette: [Tarea planificada]
 - Romi: [Tarea planificada]
 - Nahir: [Tarea planificada]
+- Marcelo: [Tarea planificada]
 
 🔹 ¿Algún impedimento?
 
 - Ivette: [Sí / No / Detalles]
 - Romi: [Sí / No / Detalles]
 - Nahir: [Sí / No / Detalles]
+- Marcelo: [Sí / No / Detalles]
 
 ### Sprint Review - Sprint 2
 
