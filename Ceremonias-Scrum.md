@@ -109,7 +109,7 @@ Reflexión final
 
 ### Sprint Planning - Sprint 1
 
-**Fecha:** 
+**Fecha:*08/05/2025* 
 
 **Participantes:**  
 - Ivette Nobiltá (Scrum Master)  
@@ -136,7 +136,7 @@ Reflexión final
 
 - 
 
-### Daily Meeting - 02/05/2025
+### Daily Meeting - 08/05/2025
 
 **Participantes:**  
 - Ivette Nobiltá  
@@ -145,33 +145,33 @@ Reflexión final
 - Marcelo Luna Dalla Lasta
 - Octavio Arnaudo
 
-🔹 ¿Qué hice ayer?
+🔹 ¿Qué hice?
 
-- Ivette: [Tarea realizada]
-- Romi: [Tarea realizada]
-- Nahir: [Tarea realizada]
-- Marcelo: [Tarea realizada]
-- Octavio: [Tarea realizada]
+- Ivette: Planning
+- Romi: Mock ups
+- Nahir: Validaciones de login/registro
+- Marcelo: Componente reseñas
+- Octavio: 
 
-🔹 ¿Qué voy a hacer hoy?
+🔹 ¿Qué voy a hacer?
 
-- Ivette: [Tarea planificada]
-- Romi: [Tarea planificada]
-- Nahir: [Tarea planificada]
-- Marcelo: [Tarea planificada]
-- Octavio: [Tarea planificada]
+- Ivette: Registrar documentación y componente historial de compras
+- Romi: 
+- Nahir: 
+- Marcelo: 
+- Octavio: 
 
 🔹 ¿Algún impedimento?
 
-- Ivette: [Sí / No / Detalles]
-- Romi: [Sí / No / Detalles]
-- Nahir: [Sí / No / Detalles]
-- Marcelo: [Sí / No / Detalles]
-- Octavio: [Sí / No / Detalles]
+- Ivette: Si, no tengo tiempos amplios, lo que me deja con tiempos pequeños y no puedo avanzar con una tarea "de una sola sentada"
+- Romi: 
+- Nahir: 
+- Marcelo: 
+- Octavio: 
 
 ### Sprint Review - Sprint 1
 
-**Fecha:** -
+**Fecha: 14/05/2025** 
 
 **Participantes:**  
 - Ivette Nobiltá (Scrum Master)  
