@@ -150,23 +150,23 @@ Reflexión final
 - Ivette: Planning
 - Romi: Mock ups
 - Nahir: Validaciones de login/registro
-- Marcelo: Componente reseñas
+- Marcelo: Crud reseña frontend. Modal reseñas libros. Fix bug no muestra portadas
 - Octavio: 
 
 🔹 ¿Qué voy a hacer?
 
 - Ivette: Registrar documentación y componente historial de compras
 - Romi: 
-- Nahir: 
-- Marcelo: 
+- Nahir: ver funcionamiento seguridad token incluir si toquen a  expirado . Y seguir con otra historia de usuario .
+- Marcelo: Fix datos usuario. Leer apuntes otras materias
 - Octavio: 
 
 🔹 ¿Algún impedimento?
 
 - Ivette: Si, no tengo tiempos amplios, lo que me deja con tiempos pequeños y no puedo avanzar con una tarea "de una sola sentada"
 - Romi: 
-- Nahir: 
-- Marcelo: 
+- Nahir: ninguno más que el tiempo
+- Marcelo: Tiempo
 - Octavio: 
 
 ### Sprint Review - Sprint 1
