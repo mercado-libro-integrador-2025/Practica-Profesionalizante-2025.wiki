@@ -131,6 +131,8 @@ Reflexión final
 - Logra actualizar los diagramas solicitados
 - Logra crear un registro y login de usuarios mediante el acceso a los datos de la DB
 - Logra crear un CRUD de productos y/o servicios
+- Lograr rediseñar y optimizar el footer y navbar, asegurando que sean atractivos, funcionales y completamente responsivos.
+- Lograr mejorar la visibilidad y usabilidad del carrito, garantizando que sea accesible sin bloquear la vista de productos
 
 🚩 Observaciones
 
@@ -151,7 +153,7 @@ Reflexión final
 - Romi: Mock ups
 - Nahir: Validaciones de login/registro
 - Marcelo: Crud reseña frontend. Modal reseñas libros. Fix bug no muestra portadas
-- Octavio: 
+- Octavio: Rediseñar el footer y navbar. Implementar carrito flotante.
 
 🔹 ¿Qué voy a hacer?
 
@@ -159,7 +161,7 @@ Reflexión final
 - Romi: 
 - Nahir: ver funcionamiento seguridad token incluir si toquen a  expirado . Y seguir con otra historia de usuario .
 - Marcelo: Fix datos usuario. Leer apuntes otras materias
-- Octavio: 
+- Octavio: investigar estéticas responsivas. Usar los colores predefinidos.
 
 🔹 ¿Algún impedimento?
 
@@ -167,7 +169,7 @@ Reflexión final
 - Romi: 
 - Nahir: ninguno más que el tiempo
 - Marcelo: Tiempo
-- Octavio: 
+- Octavio: Tiempo
 
 ### Sprint Review - Sprint 1
 
