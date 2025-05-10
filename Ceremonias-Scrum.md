@@ -145,7 +145,7 @@ Reflexión final
 - Romina Gabriela Navarrete  
 - Nahir Nicolás Ñañez
 - Marcelo Luna Dalla Lasta
-- Octavio Arnaudo
+- Octavio Arnaudo 
 
 🔹 ¿Qué hice?
 
@@ -158,7 +158,6 @@ Reflexión final
 🔹 ¿Qué voy a hacer?
 
 - Ivette: Registrar documentación y componente historial de compras
-- Romi: 
 - Nahir: ver funcionamiento seguridad token incluir si toquen a  expirado . Y seguir con otra historia de usuario .
 - Marcelo: Fix datos usuario. Leer apuntes otras materias
 - Octavio: investigar estéticas responsivas. Usar los colores predefinidos.
@@ -166,7 +165,6 @@ Reflexión final
 🔹 ¿Algún impedimento?
 
 - Ivette: Si, no tengo tiempos amplios, lo que me deja con tiempos pequeños y no puedo avanzar con una tarea "de una sola sentada"
-- Romi: 
 - Nahir: ninguno más que el tiempo
 - Marcelo: Tiempo
 - Octavio: Tiempo
