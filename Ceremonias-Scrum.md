@@ -109,7 +109,7 @@ Reflexión final
 
 ### Sprint Planning - Sprint 1
 
-**Fecha:*08/05/2025* 
+**Fecha: 08/05/2025**
 
 **Participantes:**  
 - Ivette Nobiltá (Scrum Master)  
@@ -169,6 +169,37 @@ Reflexión final
 - Marcelo: Tiempo
 - Octavio: Tiempo
 
+### Daily Meeting - 11/05/2025
+
+**Participantes:**  
+- Ivette Nobiltá  
+- Romina Gabriela Navarrete  
+- Nahir Nicolás Ñañez
+- Marcelo Luna Dalla Lasta
+- Octavio Arnaudo 
+
+🔹 ¿Qué hice?
+
+- Ivette: Componente Dashboard
+- Romi: Diseño home. Integración de redireccionamiento para app móvil desde app web
+- Nahir: Validaciones de login/registro. Modal sinopsis de libro.
+- Marcelo: Estudiar
+- Octavio: Rediseñar el footer y navbar. Implementar carrito flotante.
+
+🔹 ¿Qué voy a hacer?
+
+- Ivette: Registrar documentación. Implementar validaciones en los formularios del dashboard del cliente.
+- Nahir: Modal sinopsis de libro. Redireccionamiento post registro.
+- Marcelo: -
+- Octavio: Componente contacto
+
+🔹 ¿Algún impedimento?
+
+- Ivette: Tiempo. Conflictos de organización/comunicación.
+- Nahir: Tiempo
+- Marcelo: Tiempo
+- Octavio: Tiempo
+
 ### Sprint Review - Sprint 1
 
 **Fecha: 14/05/2025** 
@@ -221,13 +252,14 @@ Reflexión final
 
 ### Sprint Planning - Sprint 2
 
-**Fecha:** 
+**Fecha: 16/05/2025** 
 
 **Participantes:**  
 - Ivette Nobiltá (Scrum Master)  
 - Romina Gabriela Navarrete (Developer)  
 - Nahir Nicolás Ñañez (Developer)
 - Marcelo Luna Dalla Lasta (Developer)
+- Octavio Arnaudo
 
 🎯 Objetivos del Sprint
 
