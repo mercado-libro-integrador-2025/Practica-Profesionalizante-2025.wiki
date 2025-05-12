@@ -60,21 +60,28 @@ Scrum propone eventos regulares para garantizar la transparencia, la inspección
 
 ### Sprint Review - Sprint 0
 
-**Fecha:** -
+**Fecha: 11/05/2025** -
 
 **Participantes:**  
 - Ivette Nobiltá (Scrum Master)  
 - Romina Gabriela Navarrete (Developer)  
 - Nahir Nicolás Ñañez (Developer)
 - Marcelo Luna Dalla Lasta (Developer)
+- Octavio Arnaudo (Developer)
 
 Feedback recibido
 
-- 
+- Buenas tardes equipo:
+
+Con respecto al link del team esta como privado, no se puede acceder. 
+
+En relación a los documentos en la wiki si es factible linkear los pdf a un drive, se los agradecería asi me es mas ágil visualizar.
+
+El resto se observa completo, Wiki, Issues, et. Logrados los puntos.
 
 Estado final del Sprint
 
-- [Cumplido / Parcialmente Cumplido / No Cumplido]
+- Cumplido
 
 ### Sprint Retrospective - Sprint 0
 
@@ -85,6 +92,7 @@ Estado final del Sprint
 - Romina Gabriela Navarrete (Developer)  
 - Nahir Nicolás Ñañez (Developer)
 - Marcelo Luna Dalla Lasta (Developer)
+- Octavio Arnaudo (Developer)
 
 🟢 ¿Qué salió bien?
 
