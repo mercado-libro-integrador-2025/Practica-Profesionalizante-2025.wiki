@@ -79,13 +79,15 @@ En relación a los documentos en la wiki si es factible linkear los pdf a un dri
 
 El resto se observa completo, Wiki, Issues, et. Logrados los puntos.
 
+_#TK46 para aplicar correcciones mencionadas_
+
 Estado final del Sprint
 
 - Cumplido
 
 ### Sprint Retrospective - Sprint 0
 
-**Fecha:** -
+**Fecha: 12/05/2025** -
 
 **Participantes:**  
 - Ivette Nobiltá (Scrum Master)  
@@ -94,20 +96,7 @@ Estado final del Sprint
 - Marcelo Luna Dalla Lasta (Developer)
 - Octavio Arnaudo (Developer)
 
-🟢 ¿Qué salió bien?
-
-- 
-- 
-
-🟠 ¿Qué se puede mejorar?
-
-- 
-- 
-
-Plan de Mejora
-
-- 
-- 
+[Retrospective Board](https://ideaboardz.com/for/Sprint%200%20Retrospective/5553631)
 
 Reflexión final
 
