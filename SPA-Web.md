@@ -4,7 +4,7 @@ Este [repositorio](https://github.com/mercado-libro-integrador-2025/MercadoLibro
 
 🔹 Documentos:
 
-[IEEE830 - MercadoLibro 2025.pdf](https://drive.google.com/file/d/1DUAaMgS4BUKGNC6vpd4EW5RfexXu52m3/view?usp=sharing)
+[IEEE830 - MercadoLibro 2025](https://drive.google.com/file/d/1DUAaMgS4BUKGNC6vpd4EW5RfexXu52m3/view?usp=sharing)
 
 🔶 Diagramas: 
 
