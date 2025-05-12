@@ -8,13 +8,13 @@ Este [repositorio](https://github.com/mercado-libro-integrador-2025/MercadoLibro
 
 🔶 Diagramas: 
 
-[DER-mercadoLibro](https://github.com/user-attachments/assets/9e3ebd85-b058-4bc7-88ad-2b1a5505b395)
+[DER-mercadoLibro](https://drive.google.com/file/d/1NYhf1Mi4DnJRdpwLpwq91KM1LZ0Gmd3R/view?usp=sharing)
 
-[MER](https://github.com/user-attachments/assets/b14cc286-134a-4ab7-9006-7d164c1ebeb6)
+[MER](https://drive.google.com/file/d/1ykJrLVQqVnuIVmjNsVEz3VBeoS5db7Oy/view?usp=sharing)
 
-[Diagrama de Clases ML.pdf](https://github.com/user-attachments/files/19959763/Diagrama.de.Clases.ML.pdf)
+[Diagrama de Clases ML](https://drive.google.com/file/d/1aC1a_1QaVAOubSMm2m0Kf1qURf3rnzc8/view?usp=sharing)
 
-[Diagrama Casos de Uso ML.pdf](https://github.com/user-attachments/files/19959947/Diagrama.Casos.de.Uso.ML.pdf)
+[Diagrama Casos de Uso ML](https://drive.google.com/file/d/1A2kXcJIygH8OkijtO0ZxWWIpbcmC3A2p/view?usp=sharing)
 
 
 🌟 Objetivo
