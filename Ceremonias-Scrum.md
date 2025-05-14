@@ -100,7 +100,32 @@ Estado final del Sprint
 
 Reflexión final
 
-- 
+* Aspectos Positivos:
+> * Capacidad de Resolver: A pesar de estar fuera de tiempo, el equipo logró completar el sprint, mostrando resiliencia.
+
+> * Comunicación Mejorada: Hubo un esfuerzo por mejorar la comunicación intragrupal, lo cual es clave para el trabajo en equipo.
+
+> * Cumplimiento de Objetivos: Las acciones del Sprint 0 se completaron en menos de dos semanas, destacando eficiencia.
+
+> * Buena Dinámica de Equipo: No se presentaron conflictos mayores, lo que refleja un ambiente colaborativo.
+
+* Oportunidades de Mejora:
+> * Precisión en la Comunicación: Aún se identificaron malentendidos, lo que indica que debe ser más clara y directa.
+
+> * Planificación Adecuada: Es necesario tener un mejor planning desde el inicio para organizarse correctamente.
+
+> * No Dar Nada por Sentado: Evitar suposiciones y asegurar que todos estén alineados.
+
+> * Mejora Continua: Reforzar las instancias de aprendizaje y las dinámicas de equipo.
+
+* Acciones a Tomar:
+> * Definir desde el inicio un planning claro y estructurado.
+
+> * Mejorar la precisión y claridad en la comunicación para reducir malentendidos.
+
+> * Fortalecer las sesiones de aprendizaje y retroalimentación del equipo.
+
+_En resumen, el equipo mostró resiliencia y eficiencia a pesar de los desafíos iniciales. Sin embargo, debe enfocarse en planificar mejor y ser más preciso en la comunicación para evitar malentendidos._
 
 ----
 
@@ -130,10 +155,6 @@ Reflexión final
 - Logra crear un CRUD de productos y/o servicios
 - Lograr rediseñar y optimizar el footer y navbar, asegurando que sean atractivos, funcionales y completamente responsivos.
 - Lograr mejorar la visibilidad y usabilidad del carrito, garantizando que sea accesible sin bloquear la vista de productos
-
-🚩 Observaciones
-
-- 
 
 ### Daily Meeting - 08/05/2025
 
@@ -196,6 +217,7 @@ Reflexión final
 - Nahir: Tiempo
 - Marcelo: Tiempo
 - Octavio: Tiempo
+- Romina: Conexión a internet caída por tiempo indeterminado.
 
 ### Sprint Review - Sprint 1
 
