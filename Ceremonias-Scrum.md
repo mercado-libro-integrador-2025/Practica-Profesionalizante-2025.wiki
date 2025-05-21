@@ -196,7 +196,7 @@ Mejorar la funcionalidad y la calidad del proyecto **MercadoLibro Móvil**, aseg
 |---------------------------|-------------|------------------------|-----------------------|
 | Ivette Nobiltá             | Sprint Planning | Inicializar el repositorio Mobile | Poco tiempo |
 | Romina Gabriela Navarrete  | -           | -                      | -                     |
-| Nahir Nicolás Ñañez        | -           | -                      | -                     |
+| Nahir Nicolás Ñañez        | Cloné el repo, ví lo que tenía asignado y que hacía falta | empecé con validaciones | Ninguno de momento |
 | Marcelo Luna Dalla Lasta   | -           | -                      | -                     |
 | Octavio Arnaudo            | -           | -                      | -                     |
 
@@ -209,7 +209,7 @@ Mejorar la funcionalidad y la calidad del proyecto **MercadoLibro Móvil**, aseg
 |---------------------------|-------------|------------------------|-----------------------|
 | Ivette Nobiltá             | Inicialicé el repositorio Mobile, cambiando de la base los colores fuertes y las apis a las que apuntaba el proyecto. Subo sólo frontend, ya que el backend desplegado en Render seguirá siendo usado para esta app | Iniciar con un fragmento de la app | Tiempo y organización |
 | Romina Gabriela Navarrete  | -           | -                      | -                     |
-| Nahir Nicolás Ñañez        | -           | -                      | -                     |
+| Nahir Nicolás Ñañez        | Subí la rama a remoto,continuando con validaciones | continuar con la siguiente historia de usuario/tk | de momento ninguno |
 | Marcelo Luna Dalla Lasta   | -           | -                      | -                     |
 | Octavio Arnaudo            | -           | -                      | -                     |
 
