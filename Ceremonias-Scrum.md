@@ -198,7 +198,7 @@ Mejorar la funcionalidad y la calidad del proyecto **MercadoLibro Móvil**, aseg
 | Romina Gabriela Navarrete  | -           | -                      | -                     |
 | Nahir Nicolás Ñañez        | Cloné el repo, ví lo que tenía asignado y que hacía falta | empecé con validaciones | Ninguno de momento |
 | Marcelo Luna Dalla Lasta   | -           | -                      | -                     |
-| Octavio Arnaudo            | -           | -                      | -                     |
+| Octavio Arnaudo            | Subí mi rama al remoto | Adaptar las etiquetas XML para accesibilidad | Ninguno |
 
 ---
 
@@ -211,7 +211,7 @@ Mejorar la funcionalidad y la calidad del proyecto **MercadoLibro Móvil**, aseg
 | Romina Gabriela Navarrete  | -           | -                      | -                     |
 | Nahir Nicolás Ñañez        | Subí la rama a remoto,continuando con validaciones | continuar con la siguiente historia de usuario/tk | de momento ninguno |
 | Marcelo Luna Dalla Lasta   | -           | -                      | -                     |
-| Octavio Arnaudo            | -           | -                      | -                     |
+| Octavio Arnaudo            | Continuando con el formulario de contacto | Validar campos | Tiempo |
 
 ---
 
