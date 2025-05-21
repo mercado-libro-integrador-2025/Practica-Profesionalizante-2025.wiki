@@ -202,12 +202,12 @@ Mejorar la funcionalidad y la calidad del proyecto **MercadoLibro Móvil**, aseg
 
 ---
 
-## Daily Meeting - (Pendiente)
-### Fecha: (Pendiente)
+## Daily Meeting
+### Fecha: 21/05/2025
 
 | Participante              | ¿Qué hice? | ¿Qué voy a hacer hoy? | ¿Algún impedimento? |
 |---------------------------|-------------|------------------------|-----------------------|
-| Ivette Nobiltá             | - | - | - |
+| Ivette Nobiltá             | Inicialicé el repositorio Mobile, cambiando de la base los colores fuertes y las apis a las que apuntaba el proyecto. Subo sólo frontend, ya que el backend desplegado en Render seguirá siendo usado para esta app | Iniciar con un fragmento de la app | Tiempo y organización |
 | Romina Gabriela Navarrete  | -           | -                      | -                     |
 | Nahir Nicolás Ñañez        | -           | -                      | -                     |
 | Marcelo Luna Dalla Lasta   | -           | -                      | -                     |
