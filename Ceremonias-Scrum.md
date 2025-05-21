@@ -207,7 +207,7 @@ Mejorar la funcionalidad y la calidad del proyecto **MercadoLibro Móvil**, aseg
 
 | Participante              | ¿Qué hice? | ¿Qué voy a hacer hoy? | ¿Algún impedimento? |
 |---------------------------|-------------|------------------------|-----------------------|
-| Ivette Nobiltá             | -           | -                      | -                     |
+| Ivette Nobiltá             | Sprint Planning | Inicializar repositorio mobile | Poco tiempo |
 | Romina Gabriela Navarrete  | -           | -                      | -                     |
 | Nahir Nicolás Ñañez        | -           | -                      | -                     |
 | Marcelo Luna Dalla Lasta   | -           | -                      | -                     |
