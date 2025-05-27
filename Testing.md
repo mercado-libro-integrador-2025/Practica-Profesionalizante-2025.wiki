@@ -50,11 +50,8 @@ Accesibilidad: tamaño de fuente, navegación táctil
 
 Documentación de errores vía Issues en GitHub con capturas de pantalla/logs de consola
 
-### Plantilla de Casos de Prueba (aplicable a ambas apps)
-| ID   | Historia de Usuario | Caso de Prueba   | Precondiciones  | Pasos          | Resultado Esperado | Resultado Obtenido | TAGs      | Bugs  |
-|------|---------------------|------------------|-----------------|----------------|--------------------|--------------------|-----------|-------|
-| TC01 | US01                |Registro correcto |                 |                |                    | ✔ / ✘             | Funcional |#BUG001|
-| TC02 | US03                |Agregar al carrito|                 |                |                    | ✔ / ✘             | UI        |       |
+### Plantillas de Casos de Prueba (aplicable a ambas apps)
+[Plantilla de Casos de Prueba Móvil- MercadoLibro 2025](https://drive.google.com/drive/folders/1NCDz5TyK8buI8NHUagsYWf9p_aXR-YLB)
 
 ### Accesibilidad
 
