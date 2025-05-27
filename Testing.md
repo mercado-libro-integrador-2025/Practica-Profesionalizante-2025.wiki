@@ -51,7 +51,7 @@ Accesibilidad: tamaño de fuente, navegación táctil
 Documentación de errores vía Issues en GitHub con capturas de pantalla/logs de consola
 
 ### Plantillas de Casos de Prueba (aplicable a ambas apps)
-[Plantilla de Casos de Prueba Móvil- MercadoLibro 2025](https://drive.google.com/drive/folders/1NCDz5TyK8buI8NHUagsYWf9p_aXR-YLB)
+[Plantilla de Casos de Prueba - MercadoLibro 2025](https://docs.google.com/spreadsheets/d/1BCjpxXM7AchS5lCuMylsvTrhT5WIfgaF/edit?gid=2090780364#gid=2090780364)
 
 ### Accesibilidad
 
