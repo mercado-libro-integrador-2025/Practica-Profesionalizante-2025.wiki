@@ -215,6 +215,19 @@ Mejorar la funcionalidad y la calidad del proyecto **MercadoLibro Móvil**, aseg
 
 ---
 
+## Daily Meeting
+### Fecha: 28/05/2025
+
+| Participante              | ¿Qué hice? | ¿Qué voy a hacer hoy? | ¿Algún impedimento? |
+|---------------------------|-------------|------------------------|-----------------------|
+| Ivette Nobiltá             | Refactorización de los componentes, simplifiqué el componente que otorga los datos de sesión y la api en uno solo, apliqué estilos generalizados a los componentes existentes | Continuar con la pasarela de pago | Tiempo y organización |
+| Romina Gabriela Navarrete  | Componente quienes somos web | Registro del poster abp.Continuar con componente quienes somos movil | Salud |
+| Nahir Nicolás Ñañez        | Validaciones login | continuar con la siguiente historia de usuario/tk | de momento ninguno |
+| Marcelo Luna Dalla Lasta   | Corrección conexión de la api del carrito | Continuar con puntos pendientes de web | Poco tiempo |
+| Octavio Arnaudo            | Continuando con el formulario de contacto | Validar campos | Tiempo |
+
+---
+
 ## Sprint Review - Sprint 2
 ### Fecha: (Pendiente)
 
