@@ -52,7 +52,7 @@ Documentación de errores vía Issues en GitHub con capturas de pantalla/logs de
 
 ### Plantillas de Casos de Prueba (aplicable a ambas apps)
 
-Testing Web Casos de Pruebas: https://docs.google.com/spreadsheets/d/1j_dZkeILOPTPUyBu7PEBkynhx-nMDeS_ZHbz1Kkxirg/edit?usp=sharing  
+Testing Web Casos de Pruebas: [Plantilla de Casos de Prueba - MercadoLibro 2025] (https://docs.google.com/spreadsheets/d/1j_dZkeILOPTPUyBu7PEBkynhx-nMDeS_ZHbz1Kkxirg/edit?usp=sharing)  
 Testing App: [Plantilla de Casos de Prueba - MercadoLibro 2025](https://docs.google.com/spreadsheets/d/1BCjpxXM7AchS5lCuMylsvTrhT5WIfgaF/edit?gid=2090780364#gid=2090780364)
 
 ### Accesibilidad
