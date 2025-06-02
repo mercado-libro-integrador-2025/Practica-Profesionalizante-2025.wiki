@@ -142,12 +142,10 @@ Implementar las funcionalidades base de la aplicación MercadoLibro Web, enfocá
 - 
 
 ### Estado Final del Sprint
-✅ **[Cumplido / Parcialmente Cumplido / No Cumplido]**
-
----
+✅ Cumplido
 
 ## Sprint Retrospective - Sprint 1
-### Fecha: (Pendiente)
+### Fecha: 02/06/2025
 
 | Participante              | Rol          |
 |---------------------------|---------------|
@@ -157,19 +155,7 @@ Implementar las funcionalidades base de la aplicación MercadoLibro Web, enfocá
 | Marcelo Luna Dalla Lasta   | Developer     |
 | Octavio Arnaudo            | Developer     |
 
-### 🟢 ¿Qué salió bien?
-- 
-
-### 🟠 ¿Qué se puede mejorar?
-- 
-
-### 📌 Plan de Mejora
-- 
-
-### 📌 Reflexión Final
-- 
-
-***
+[Tablero de Retrospective](https://ideaboardz.com/for/Retrospective%20Sprint%201/5568535)
 
 ## Sprint Planning - Sprint 2
 ### Fecha: 16/05/2025
@@ -229,7 +215,7 @@ Mejorar la funcionalidad y la calidad del proyecto **MercadoLibro Móvil**, aseg
 ---
 
 ## Sprint Review - Sprint 2
-### Fecha: (Pendiente)
+### Fecha: 04/06/2025
 
 | Participante              | Rol          |
 |---------------------------|---------------|
