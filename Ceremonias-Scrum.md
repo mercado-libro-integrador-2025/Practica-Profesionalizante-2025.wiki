@@ -224,7 +224,7 @@ Mejorar la funcionalidad y la calidad del proyecto **MercadoLibro Móvil**, aseg
 | Romina Gabriela Navarrete  | Componente quienes somos web | Registro del poster abp.Continuar con componente quienes somos movil | Salud |
 | Nahir Nicolás Ñañez        | Validaciones login | continuar con la siguiente historia de usuario/tk | de momento ninguno |
 | Marcelo Luna Dalla Lasta   | Corrección conexión de la api del carrito | Continuar con puntos pendientes de web | Poco tiempo |
-| Octavio Arnaudo            | Continuando con el formulario de contacto | Validar campos | Tiempo |
+| Octavio Arnaudo            | Ampliacion de la api de contacto | El crud de contacto para un feedback de retroalimentacion | Ninguno |
 
 ---
 
