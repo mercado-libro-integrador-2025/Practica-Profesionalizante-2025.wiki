@@ -27,3 +27,6 @@ Navigation map:
 * Realizar operaciones CRUD.
 
 * Acceder a la web institucional desde la app.
+# APK:
+[MercadoLibro.zip](https://github.com/user-attachments/files/20581809/MercadoLibro.zip)
+
